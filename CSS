@@ -1,4 +1,9 @@
-
+body{
+    background-image: url("C:/Users/yuvra/OneDrive/Pictures/Screenshots/Screenshot 2026-12-27 152030.png");
+    background-size:contain;
+    background-repeat: no-repeat;
+    background-position: center;  
+}
 nav{
     color: rgb(6, 6, 6);
 }
